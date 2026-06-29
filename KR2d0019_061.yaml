@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/61
+seq: 61
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷六十五起癸丑唐𤣥宗開元元年年止乙未唐𤣥宗天寶十四凡四十三年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷六十五
+  hash: sha256:43e0a3badd8a80d59e2a6ff502c6a30f78a91a9d51044abacc150c308822f5da
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_061-1a, image: WYG0389/WYG0389-0757a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_061.txt
+hash: sha256:7395e20de56fcf5f3740d7947e13bfe10da845bfe7c74c4494e7c33a63064ddb

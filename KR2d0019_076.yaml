@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/76
+seq: 76
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷八十周世系表略郭氏其先居邢州堯山璟生諶謀生藴藴生晉順州刺史簡俱追尊為皇帝簡生大祖諱威漢樞密使鄴都留守漢隱帝遇弒太祖北擊契丹至澶州軍變引還遂即大位國號周都汴傳二姓三王凡十年欽定四庫全書御定歷代紀事年表卷八十起辛亥周太祖廣順元年止己未周世宗顯德六年凡九年表例說臣之樞謹按五季以來嗣君改元有不合於古者梁王瑱晉主重貴即位踰年宜改不改又明年然後改漢𨼆帝及周世宗皆仍稱其先帝年號終其世而不改附識於此御定歷代紀事年表卷八十
+  hash: sha256:57dc560f40b4d5fe66fd1981459c2755a81eb0a77fca4d89bcdbdcb46fd7e4de
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_076-1a, image: WYG0390/WYG0390-0381a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_076.txt
+hash: sha256:0e57ed266677f3b45a506e83148a209a4acd8bdfce98469c3e5f47dd0817d14b

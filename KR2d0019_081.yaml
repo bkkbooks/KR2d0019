@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/81
+seq: 81
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷八十五起甲辰宋英宗治平元年止丁巳宋神宗熙寧十年凡十四年表例說臣之樞謹按英神以來周程諸儒倡明絶學而當時未究其用位不稱德兹於其卒年即冠以追封之爵併其遺行載入公侯格中其弟子有學行著聞者亦及之以示表章正學之意後朱子以寧宗慶元六年卒即冠以理宗追封之爵例同御定歷代紀事年表卷八十五
+  hash: sha256:ff66d20d8285bf35b39c99a2c46cf2e10e5684e4b7d14c4e34edb742fec3d493
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_081-1a, image: WYG0390/WYG0390-0563a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_081.txt
+hash: sha256:f3f81b6ca426e303736e3ca97b87342f658d9ce40a5f880a1df894ee813c336e

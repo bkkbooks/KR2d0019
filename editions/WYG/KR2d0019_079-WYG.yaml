@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/79
+seq: 79
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷八十三起甲辰宋真宗景徳元年止丁丑宋仁宗景祐四年凡三十四年表例説臣之樞謹按續通鑑綱目所載遼事頗畧今採遼史中有闗政理者增入至於官號則従其本國之稱以備一代之制云金表紀事例同御定歴代紀事年表卷八十三
+  hash: sha256:b97bc89889049cc8748a645798c47ac018745531f650d84771291c2881fa5bb3
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_079-1a, image: WYG0390/WYG0390-0504c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_079.txt
+hash: sha256:f98a75ae484671eeeb861dd227e510be889fb7c600e4dacfdc74f4a5547f2e88

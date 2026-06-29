@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷二十六起丙辰漢宣帝元康元年止壬辰漢成帝建始四年凡三十七年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷二十六
+  hash: sha256:67031050cc72a9ff104b775519cdf50aecac2a4f81c9c52f8ce5a38f865d8807
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_024-1a, image: WYG0388/WYG0388-0090a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十六
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_024.txt
+hash: sha256:7e18f18d6b0fddf79c4cc49e6b10bd872d0a0ff059cb26253f212f338c884a21

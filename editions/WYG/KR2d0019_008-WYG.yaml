@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九起庚子周僖王元年止己巳周惠王二十有五年凡三十年表例説臣之樞謹按五霸之興始於是卷周僖王元年終於第十二卷周簡王十四年自此諸侯漸强凡朝聘㑹盟侵伐之事同與者雖有主賓詳畧之異而各國必皆分載者例也葢一國不書則脈絡不明致増參考故不嫌疊見云御定歴代紀事年表卷九
+  hash: sha256:95231aaa0712dec2477c2581e8e516d7706d984ccf9a300e172d6541f86ebd87
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_008-1a, image: WYG0387/WYG0387-0183a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_008.txt
+hash: sha256:775ba22755e03b306db24b52d22ba7a6dbf8b30746045c4b0e0264cee46b5473

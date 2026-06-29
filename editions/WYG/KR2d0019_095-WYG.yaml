@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/95
+seq: 95
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十九起壬子元仁宗皇慶元年止庚寅元順帝至正十年凡三十年表例説見第九十八卷御定歴代紀事年表卷九十九
+  hash: sha256:7811883408f4308202c1bef37edcaa758585c77568a73e4c3f22d8e9fddc64ea
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_095-1a, image: WYG0391/WYG0391-0120a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_095.txt
+hash: sha256:439f3ceda07470984634d1316e08b00dc261cc5657e865ab2344551226ffee48

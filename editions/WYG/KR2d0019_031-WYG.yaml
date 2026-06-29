@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/31
+seq: 31
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷三十三起丁亥漢桓帝建和元年止丁未漢桓帝永康元年凡二十一年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷三十三
+  hash: sha256:ed60815777b4ee5d1a446fa8f3dd05affa654f62f38093d15df34679544db58d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_031-1a, image: WYG0388/WYG0388-0459a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_031.txt
+hash: sha256:68896880be3f3cc397b856dbe04883a5a76a3f9253bf5488d353e75a61744ac2

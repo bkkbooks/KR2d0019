@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷三十二起庚申漢安帝永寧元年止丙戌漢質帝本初元年凡二十七年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷三十二
+  hash: sha256:92045ec9d0e1155885297408a946ac6a512f57a40ccf005cd62f87923c88d67e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_030-1a, image: WYG0388/WYG0388-0405c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_030.txt
+hash: sha256:8558fcefaae9239b61a3450a3d567b73a334e35d86d4c88e6396fd1fd65793ca

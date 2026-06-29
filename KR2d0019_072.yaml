@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/72
+seq: 72
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷七十六起庚寅唐明宗長興元年止乙未唐主從珂清泰二年凡六年表例說見第七十三卷御定歷代紀事年表卷七十六
+  hash: sha256:c62c0fd4c2337ae20b14bf3f25766a0e2a4afec80b51f6064b7b0b558e2403de
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_072-1a, image: WYG0390/WYG0390-0249a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十六
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_072.txt
+hash: sha256:adb2c4b9a6cf75b931a602b0adaf24f08333ec555a22b8ac50b921359c0576bb

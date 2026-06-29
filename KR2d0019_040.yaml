@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十三起癸酉晉孝武帝寧康元年止丙申晉武帝太安二十一年凡二十四年表例說臣之樞謹按綱目凡例凡諸國同時同號者後起者稱後至前國亡則後國去後字而凡追尊前國處加前字今於秦苻堅時稱姚萇為後秦及前此趙劉曜時稱后勒為後趙本此代什翼犍三十九年當晉孝武帝太元元年為苻秦所破國以中絶及秦命劉庫仁分統代部道武帝圭依之卒成魏業今於代亡之後仍存代格附書庫仁及其子劉顯之事為魏道武即代王位張本云御定歷代紀事年表卷四十三
+  hash: sha256:1b5c9a65c77a8592a67f67f092e1870a3f7496ee5d7069035584c01a23171660
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_040-1a, image: WYG0388/WYG0388-0860c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_040.txt
+hash: sha256:b5984a9f1efad3c3cf94d242f8aaf535953c066c967e5b26540eef40ebca19aa

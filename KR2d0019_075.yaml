@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/75
+seq: 75
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷七十九漢世系表略劉氏其先沙陀人也湍生昻昻生僎僎生琠俱追尊為皇帝琠生髙祖諱知逺仕晉封北平王晉主重貴北遷髙祖稱帝於晉陽更名皓國號漢都汴傳二主凡四年欽定四庫全書御定歷代紀事年表卷七十九起丁未漢髙祖天福十二年止庚戊漢隱帝乾祐三年凡四年表例說御定歷代紀事年表卷七十九
+  hash: sha256:6fea35ce15fe9d80b3692a9c4417ccc16aa3051444d19a9f36ab467233441a44
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_075-1a, image: WYG0390/WYG0390-0361a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_075.txt
+hash: sha256:a08bdb13e262461bf0687b5c852e63fe9581876be800ae33e278d333d893eaca

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷十起庚午周襄王元年止壬寅周襄王三十有三年凡三十三年表例説見第八卷御定歴代紀事年表卷十
+  hash: sha256:7d928bf027de5938d73fa212ffc1c5cc72916fb5197e0b404ca8b94313b39699
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_009-1a, image: WYG0387/WYG0387-0224c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_009.txt
+hash: sha256:733edb8a8efab6bfaf81863c4d34d5a02294e824c06009a18d6e36576cc704c8

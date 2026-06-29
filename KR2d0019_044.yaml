@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/44
+seq: 44
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十七起壬申宋文帝元嘉九年魏太武帝延和元年止庚寅宋文帝元嘉二十七年魏太武帝太平真君十一年凡十九年表例說見第四十六卷御定歷代紀事年表卷四十七
+  hash: sha256:157d9c0d3ec763fc544412a002735cae2f6ac4b7bf28a174eb9a218b82b0bb7b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_044-1a, image: WYG0389/WYG0389-0079c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_044.txt
+hash: sha256:1dccb32eb4db171943882ba47fe09a2ed2aa507ce7b321a4091bec59f658658e

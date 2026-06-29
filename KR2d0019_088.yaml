@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/88
+seq: 88
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷九十二起辛酉宋髙宗紹興十一年止甲申宋孝宗隆興二年凡二十四年表例說臣之樞謹按宋自太祖傳位於弟子孫不得繼大統者凡百八十餘年逮髙宗以公天下之心擇太祖之後而立之乃得孝宗之賢自是以後嗣位者皆太祖之裔云詳具第八十一卷世系圖御定歷代紀事年表卷九十二
+  hash: sha256:da9df2c0597208da20eb5a1ffda9e8eb64ad15784f38b5fe9f5a264404b27237
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_088-1a, image: WYG0390/WYG0390-0810a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_088.txt
+hash: sha256:317c2a69a07f420a05e66ab1238bfcab3532ff954db185e6ad0640ff1597d3d8

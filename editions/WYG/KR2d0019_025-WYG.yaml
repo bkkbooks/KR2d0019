@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷二十七起癸巳漢成帝河平元年止庚申漢哀帝元夀二年凡二十八年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷二十七
+  hash: sha256:8609e33a3be9a179dfe1dbfd8564436f521c35fe122abe80c0929819dbe66af6
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_025-1a, image: WYG0388/WYG0388-0135a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_025.txt
+hash: sha256:ef1a93ead1beb5b45c4704ffd766fb4011a0732b7a1b84cef76065653685b049

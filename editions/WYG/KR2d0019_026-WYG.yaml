@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/26
+seq: 26
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷二十八起辛酉漢平帝元始元年止甲申漢淮陽王更始二年凡二十四年表例説臣之樞謹按王莽以外戚簒漢一十四年依例降格附載淮陽王未成君故亦虛其天位至莽始建國之初所封王舜為安新公等不見於侯王格内所以賤其黨與也降封漢諸王三十二人皆為公王子侯百八十一人皆為子亦不立格叙列不予莽之得廢黜也至天􅃫地皇之間兵革􅉕起盜賊並興如緑林之𩔖不可勝數惟於更始元年照通鑑目録所載公孫叔劉永等立國於附見之格云御定歴代紀事年表卷二十八
+  hash: sha256:b9f7dad07464be4ff13645193f6401d6ee2164f3133cc5b76dd007bf9642cf5b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_026-1a, image: WYG0388/WYG0388-0182a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十八
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_026.txt
+hash: sha256:558602a746154c545277c275ea0d4e745a5ec41add19b055deba499426096400

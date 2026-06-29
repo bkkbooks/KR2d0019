@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/86
+seq: 86
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十起丁未宋髙宗建炎元年五月止庚戌宋高宗建炎四年凡三年有竒表例説臣之樞謹按徽欽北狩宋祚幾絶自髙宗南渡得延百五十餘年之祀同符晉元是為南宋故以為是卷之首御定歴代紀事年表卷九十
+  hash: sha256:1f8fdc1ddc991633cc583e9bd70f49e72f6a31561e6ebad756411b498a1aea83
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_086-1a, image: WYG0390/WYG0390-0724a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_086.txt
+hash: sha256:7a51a1c3840be78f25ee6a24551bda5f9287bdec647b9946df6f24c1fb99a70e

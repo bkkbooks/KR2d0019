@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷二十二起丁未漢惠帝元年年止甲申漢文帝後七凡三十八年表例説臣之樞謹按高后呂氏稱制綱目凡例所謂簒位干統而不及傳世者也故既虚天位於上而紀年復不大書又呂氏所名孝惠子淮陽王彊等必置於漢宗室諸王之末諸呂封王如呂王台等必置於漢功臣侯者之末所以抑僣偽扶正統也凡王侯有關當代之事詳著本代格内至其卒則於本格之内合其平生而書其大略或載其遺事及名臣論斷如此卷酇侯蕭何畱侯張良絳侯周勃等是也不徒采史漢年表而已漢以後各代同御定歴代紀事年表卷二十二
+  hash: sha256:6b6569c1947414231b9b264b2de014683a49b28c881ef554e43c84d4cfa2ca73
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_020-1a, image: WYG0387/WYG0387-0692c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_020.txt
+hash: sha256:bebcb3e6de310a28a9ed5d4c7bbd31e143c5901778bbf7610a816fe19e24a95b

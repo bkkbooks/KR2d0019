@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷十八起戊寅周威烈王二十有三年止丙午周愼靚王六年凡八十九年表例説臣之樞謹按朱子綱目始於周威烈王之二十三年分注止載秦楚齊晉燕及魏趙韓八國今年表接前卷仍照前備列魯宋等國於中云御定歴代紀事年表卷十八
+  hash: sha256:cc34d53b7d995a3c1b5d3db9680caf4e8729483b7636b4c623bb86e6356f9d21
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_016-1a, image: WYG0387/WYG0387-0529c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷十八
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_016.txt
+hash: sha256:6c083ab538244c768c3f70ad50d8df5da111ffe3add08ae2273ef42795da4ea7

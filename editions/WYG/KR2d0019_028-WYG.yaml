@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷三十起戊午漢明帝永平元年止戊子漢章帝章和二年凡三十一年表例説臣之樞謹按年表一書取資於綱目居多間有事闗勸戒而綱目未大書者則博採考異正誤以補之如漢明帝遣使之天竺求佛法綱目未大書其事厥後虚無之教遍滿天下甚至有三捨身於同泰寺迎佛骨至京師者釁端皆自此起今於永平八年照考異特書之庶與後魏孝明帝神龜元年綱目大書遣使如西域求佛書同一示戒之義云御定歴代紀事年表卷三十
+  hash: sha256:450fa69ec4bf1298de0823fb6351910344c7fa3eab41306510b80f5456f603a1
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_028-1a, image: WYG0388/WYG0388-0297a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_028.txt
+hash: sha256:16553656b3311de7eb29185c63ffdc74d8110829dba3a13c1f21c69352648b8c

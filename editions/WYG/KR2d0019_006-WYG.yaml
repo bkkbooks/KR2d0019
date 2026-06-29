@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷七起丁卯周夷王元年止戊午周平王四十有八年凡一百七十二年表例説臣之樞謹按史記十二諸侯年表起於共和元年通鑑前編及綱目前編入周夷王後所載諸侯生卒傳國皆有年可紀今從前編次十二諸侯自夷王元年始十二國外尚百餘邦或以附庸或以同姓或以地相近有事可紀則次第附見之御定歴代紀事年表卷七
+  hash: sha256:77c297f9dfcc6343985f9f7cfc334dac12a28d574a88c3e7d282690041f36821
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_006-1a, image: WYG0387/WYG0387-0108a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_006.txt
+hash: sha256:c3c43758bc60b6d6476cf28930525d3a9462e47ebae0797c414d92499ae2f116

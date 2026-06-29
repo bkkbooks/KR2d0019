@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/65
+seq: 65
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷六十九起乙酉唐順宗永貞元年二月止丙午唐敬宗寶厯二年凡二十一年有竒表例説見第六十六及六十七六十八卷御定歴代紀事年表卷六十九
+  hash: sha256:ed9b1335e88b18c976999e1c9470bff2b2a123b2eddf04d7b89bd8eba18aebda
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_065-1a, image: WYG0389/WYG0389-0904c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_065.txt
+hash: sha256:407c9015d2bd53c6e62f7952c289edbbebf4be422424d5694195d7ac00277d2e

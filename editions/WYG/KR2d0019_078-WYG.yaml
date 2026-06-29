@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/78
+seq: 78
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷八十二起丁丑宋太宗太平興國二年止癸卯宋真宗咸平六年凡二十七年表例説臣之樞謹按太宗太平興國四年諸國諸鎮盡平惟遼雄據朔方至下卷真宗時澶淵盟後宋與遼號稱兄弟之國倣三國魏吴例紀遼事于次格御定歴代紀事年表卷八十二
+  hash: sha256:b594583f89e0b31bc9eb697df4ed0207630bb802b515a43f629d879f2b129040
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_078-1a, image: WYG0390/WYG0390-0470a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_078.txt
+hash: sha256:54b286ee348c909e1e770b19aa8dbf14cd52e50715878133a49c2800dbe8b734

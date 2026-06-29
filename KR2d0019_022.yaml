@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/22
+seq: 22
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷二十四起癸丑漢武帝元朔元年止丙子漢武帝元封六年凡二十四年表例說臣之樞謹按武帝元鼎二年始通西域至宣帝神爵三年始置西域都護其西域五十餘國因事錯雜互見而道里逺近疆域大小猝難區辨今依漢書所載西域國名疆界仍繪圖於前以備參考云御定歷代紀事年表卷二十四
+  hash: sha256:ffe66bcfe65fa1b02fc2524fb27aa29b3b50f816d849fd4ead9c09596966a88a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_022-1a, image: WYG0388/WYG0388-0001a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十四
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_022.txt
+hash: sha256:bcf3e21e13d9d4c86b675b3222c61a21b6e77effbe947980fe846f94ea13508d

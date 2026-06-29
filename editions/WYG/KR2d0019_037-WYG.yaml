@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/37
+seq: 37
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷四十起辛亥晉惠帝元康元年止丙子晉愍帝建興四年凡二十六年表例説臣之樞謹按永嘉之亂劉淵實為之方其與李雄建國改元通鑑目録即書曰漢髙祖劉淵成太宗李雄凡十六國皆然今例於其僭號之後稱漢主劉淵成主李雄照綱目分注之張軌為前涼始祖故於本國叙事特詳王浚劉琨乃心晉室而當時各據州郡故其有事之年亦為叙入本格與僭國無異乃侯王中變例也又當時小國如鮮卑宇文氏仇池楊氏遼西段氏等與諸僭國事相參照併附見焉御定歴代紀事年表卷四十
+  hash: sha256:b787a406cb800da423c440837235cd6fe60a467d5591b69d760f76beb0b9a71f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_037-1a, image: WYG0388/WYG0388-0724c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_037.txt
+hash: sha256:8f3e493005387dc0b5465e8394186f5c457d4d61d5201720987e628bb625c6c0

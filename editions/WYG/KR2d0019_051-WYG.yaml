@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/51
+seq: 51
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷五十四起丁未梁武帝大通元年魏孝明帝孝昌三年止癸丑梁武帝中大通五年魏孝武帝永熈二年凡七年表例説見第四十六卷御定歴代紀事年表卷五十四
+  hash: sha256:ba3b798856565d3021d99422d40da7269e8aa9e233a6fe9618d2e6f76a624ec3
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_051-1a, image: WYG0389/WYG0389-0336a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷五十四
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_051.txt
+hash: sha256:376c7711ad9c599e6e04f847560ab99e213bcc7c38e5afbbba52c795f1d12af0

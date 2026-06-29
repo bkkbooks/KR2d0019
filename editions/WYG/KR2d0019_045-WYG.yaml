@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷四十八起辛卯宋文帝元嘉二十八年魏太武帝正平元年止甲辰宋孝武帝大明八年魏文成帝和平五年凡十四年表例説見第四十六卷御定歴代紀事年表卷四十八
+  hash: sha256:b3d932f46e68744fbcdbbaa80360b66c39c23a15a2bcc166b3ddf2ac3957c551
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_045-1a, image: WYG0389/WYG0389-0125a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十八
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_045.txt
+hash: sha256:fa1eced109fb17d38da84e7482c4bad592ee1b4e7fff3ed594d237a8bc00f3b4

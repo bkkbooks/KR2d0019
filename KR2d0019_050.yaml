@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/50
+seq: 50
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷五十三起丙申梁武帝天監十五年魏孝明帝熙平元年止丙午梁武帝普通七年魏孝明帝孝昌二年凡十一年表例說見第四十六卷御定歷代紀事年表卷五十三
+  hash: sha256:cca6fcb229aa7eaac07515614903d1b009c3f682ee313fa6b13a5919e60b5c22
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_050-1a, image: WYG0389/WYG0389-0316c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷五十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_050.txt
+hash: sha256:082dfffb31d73dd3605f2335dd85fce6170d409083f1938afd83da88ac60d4c4

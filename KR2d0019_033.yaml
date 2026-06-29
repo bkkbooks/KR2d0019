@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/33
+seq: 33
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷三十五起庚午漢獻帝初平元年止乙酉漢獻帝建安十年凡十六年表例說臣之樞謹按東漢宗室諸王東海王羡等至曹丕稱帝俱降為侯今不於丕稱帝之年見之而提叙於諸王嗣封之年不豫其降亦不沒其實也御定歷代紀事年表卷三十五
+  hash: sha256:cf1e9de7bf832e0812d1f7fd39b1682522b59b58c8eca994bd572213a73fb662
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_033-1a, image: WYG0388/WYG0388-0542a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_033.txt
+hash: sha256:67dff58c82cc7891702f81abfb37093a441a2f7cd34f636345124b706c619062

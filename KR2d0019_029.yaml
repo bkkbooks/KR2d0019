@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/29
+seq: 29
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷三十一起己丑漢和帝永元元年止己未漢安帝元初六年凡三十一年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷三十一
+  hash: sha256:d80a2614ce5bc980af996f2fcc767bdd73d8023a2321f5b8f93b1e36be54ea59
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_029-1a, image: WYG0388/WYG0388-0359a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_029.txt
+hash: sha256:594f64ffd95bad5dd36a9a877df1e950bf5bc204b5c623feedad21c225b8a7ca

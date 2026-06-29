@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷二十六起丙辰漢宣帝元康元年止壬辰漢成帝建始四年凡三十七年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷二十六
+  hash: sha256:55fee7b38ad560e6a9e295560be2352803a296ddbc8d99badc1c748bb36ca4ff
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_024-1a, image: WYG0388/WYG0388-0090a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷二十六
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_024.txt
+hash: sha256:fbc1d8dfcc74e2268cfde1bb9dcc857fd970b910ab798694ddcdf4b8b8422b9f

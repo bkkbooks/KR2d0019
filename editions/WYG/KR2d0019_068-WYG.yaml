@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/68
+seq: 68
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷七十二起乙酉唐昭宗龍紀元年三止丁卯唐昭宣帝天祐四年月凡十八年有奇表例説見第六十七及六十八卷御定歴代紀事年表卷七十二
+  hash: sha256:3f65126d39336532ef6b6e71f6986da2fd27c6ecdb4112488d3be9731d45bc61
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_068-1a, image: WYG0390/WYG0390-0119c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_068.txt
+hash: sha256:a54f1a2bfd932b4c432777e356a43037e852275b2b2007189461b3b9988bf196

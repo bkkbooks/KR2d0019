@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/93
+seq: 93
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十七起庚申宋理宗景定元年止己卯宋帝昺祥興二年元世祖至元十六年凡二十年表例說臣之樞謹按元世祖中綂元年係正綂之始故其勲臣封爵亦得附見至宋帝㬎降元大書元世祖文武皇帝至元十三年例詳第五十九卷御定歴代紀事年表卷九十七
+  hash: sha256:f3b9b9722a9045dd4153b84184c9bf90a44b5fb6e12b68834c0c2b40261af51a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_093-1a, image: WYG0391/WYG0391-0051a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_093.txt
+hash: sha256:c4856a6bab55d8357800efc874c76f8d9cee5f4f47be36d30be41b3f63684093

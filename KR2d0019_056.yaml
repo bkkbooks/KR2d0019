@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/56
+seq: 56
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷六十起庚戌隋文帝開皇十年止戊寅隋恭帝侑義寧二年四月凡十八年有奇表例說見第二十一及二十二二十三卷御定歷代紀事年表卷六十
+  hash: sha256:bf1fde5744e8858c6a727f4a593e9aa108f81de5557cab28f0849a7635ea2736
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_056-1a, image: WYG0389/WYG0389-0541c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_056.txt
+hash: sha256:3e983fd8ab6e77cd9a561d9a44046fb9cde7104dcee4aef867dedb5dbd2ab415

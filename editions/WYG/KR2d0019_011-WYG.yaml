@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷十二起辛未周定王十有七年止己丑周簡王十有四年凡十九年表例説臣之樞謹案定王十六年五霸始畢故另分卷帙餘見第八卷御定歴代紀事年表卷十二
+  hash: sha256:e1d92af9f4f282ddfa6df90c300a11c14ed568797aa171f59b2c42a46c290cef
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_011-1a, image: WYG0387/WYG0387-0313a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_011.txt
+hash: sha256:3d70973710cb7c84edf7341814767e7b299bc0cacff09f01c72f2da123373791

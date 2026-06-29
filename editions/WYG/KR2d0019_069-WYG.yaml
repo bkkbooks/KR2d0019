@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷七十三梁世系表畧朱氏宋州碭山人髙祖黯生茂林茂林生信信生誠以五經教授鄉里誠生温是為太祖温仕唐唐僖宗賜名全忠以梁王受唐禪更名晃國號梁都汴州尋遷洛陽傳二主凡十七年御定歴代紀事年表卷七十三起丁卯梁太祖開平元年四月止甲戌梁主瑱乾化四年凡七年有奇表例説臣之樞謹按歐陽修起梁唐歴晉漢周作五代史司馬光通鑑亦訖於五代而於梁唐等紀之上加一後字以别於前代之號後五代之稱自此始自唐季天下割裂至是諸國諸鎮據土稱雄莫能相一綱目以為無綂分注之今倣其義虛天位於上天位之下首表梁事次書諸國諸鎮後唐至後周例同御定歴代紀事年表巻七十三
+  hash: sha256:18384dabe98fd162aeb7ef01520c7c0185166f548f15337549af9cf0e38ea6aa
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_069-1a, image: WYG0390/WYG0390-0154c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_069.txt
+hash: sha256:750563442622997a8029bcdded828ce10f9ffecf3bb84a8f6372769a1c9776ac

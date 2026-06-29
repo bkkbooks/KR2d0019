@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十五起乙巳晉安帝義熙元年止庚申晉恭帝元熙二年凡十六年表例說臣之樞謹按晉恭帝元熙二年庚申即宋武帝永初元年一年之中見兩國年號今以庚申分作此卷之尾下卷之首兩國年號俱得不沒其實云宋齊之際齊梁之際梁陳之際例同御定歷代紀事年表卷四十五
+  hash: sha256:e97be695e70ac24de9625e73a3243552218ce6e187c6e5260c975ebe87bcb859
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_042-1a, image: WYG0388/WYG0388-0945a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_042.txt
+hash: sha256:47f6313bfee489f4de82e03eda79e6b33d16116d41ea2425d553d5695b068533

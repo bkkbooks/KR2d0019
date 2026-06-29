@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/92
+seq: 92
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷九十六起甲午宋理宗端平元年止己未宋理宗開慶元年凡二十六年表例說見第九十四卷御定歷代紀事年表卷九十六
+  hash: sha256:b5598c4d9736388fb48fd3aad230e6562a7864c587655d9125f0b96025bd9f5e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_092-1a, image: WYG0391/WYG0391-0029a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十六
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_092.txt
+hash: sha256:09bcf23827ade38ec863ab44dda9f5959ee0b6b41aecd32e9b48472aa72e91f4

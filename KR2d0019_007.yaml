@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷八起己未周平王四十有九年止己亥周莊王十有五年凡四十一年表例說臣之樞謹案孔子作春秋始於是卷平王四十九年實魯隱公元年終於第十六卷敬王三十九年實魯哀公十四年凡二百四十二年是為麟經經文悉見表內惟左傳不能詳載而有補經所未備者雖微必録又其所紀事實或總叙或追叙今俱分見於各國各年之下例也春秋紀魯事曰公曰我曰來本國之辭也今侯國各用本國之辭倣此惟附見小國及戎夷等間用當時記者之辭又記事繫于月而不日惟春秋經文所書仍遵用之胡傳發眀聖經義例者亦為採入御定歷代紀事年表卷八
+  hash: sha256:114624eb91ff6fc0fc6c4132d5e4cda9ad11f29faff8e16b68d2a61af2f502d3
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_007-1a, image: WYG0387/WYG0387-0139a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_007.txt
+hash: sha256:6468d213e225beeebe522f63b422d343d448986fc08dc115d6c94fceea30f3e0

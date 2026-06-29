@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/67
+seq: 67
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷七十一起庚辰唐懿宗咸通元年止戊申唐僖宗文德元年凡二十九年表例說臣之樞謹按唐自武宗削平叛亂威令克張至大中而藩方復熾延及懿僖之世龎勛倡亂而黃巢秦宗權等寇盜蜂起因另為一格附書之見唐室將傾流禍者非特宦官藩鎮巳也御定歷代紀事年表卷七十一
+  hash: sha256:8f5f04e1367b2475a557f4b8a9776754246f730de1ebff3745c6becde80418e9
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_067-1a, image: WYG0390/WYG0390-0073c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_067.txt
+hash: sha256:8c33aab1f7ab3d1754bba0332eab0f0eaa99f1f42a68723949ce85326af4b93b

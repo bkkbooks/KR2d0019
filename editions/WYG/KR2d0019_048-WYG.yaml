@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/48
+seq: 48
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷五十一起申戌齊明帝建武元年魏孝文帝太和十八年止壬午齊和帝中興二年三月魏宣武帝景明三年三月凡八年有奇表例説臣之樞謹按齊明帝之初歲三易主三改元曰主昭業隆昌曰主昭文延興曰明帝建武通鑑以後為正止書明帝建武元年今於歲首書建武而昭業昭文之元則附注之御定歴代紀事年表卷五十一
+  hash: sha256:bba8f9d47f6ac464b712e24617b9f498c678e9addc17408a229337d6705b5a1b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_048-1a, image: WYG0389/WYG0389-0230a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷五十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_048.txt
+hash: sha256:fad8c4cefd1842488f96bd93583a4139e584e3698329cc2808cd057f57caff08

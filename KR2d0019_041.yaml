@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/41
+seq: 41
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十四起丁酉晉安帝隆安元年止甲辰晉安帝元興三年凡八年表例說臣之樞謹按晉自隆安而後如後凉呂隆南凉秃髮利鹿孤北凉沮渠䝉遜西凉李皓後秦姚興西秦乞伏乾歸後燕慕容熙南燕慕容備德等爭雄者益盛惟乞伏乾歸降於姚興故附西秦於後秦格之下至下卷義熙五年乾歸復即秦王位仍照諸僣國例書之御定歷代紀事年表卷四十四
+  hash: sha256:e0f02ed5986f9fdda9b0e9f9c4ffb58ee3f0f26fb4400b2ae954c521b2e9b042
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_041-1a, image: WYG0388/WYG0388-0908a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十四
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_041.txt
+hash: sha256:0af4f8e8f2c78867ada5683213f7f549a61d15a7d0a98450c6fe9a16b47e50df

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/85
+seq: 85
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷八十九起甲辰宋徽宗宣和六年止丁未宋欽宗靖康二年四月凡三年有竒表例説臣之樞謹按遼天祚以保大五年亡於金而西遼耶律達實稱帝但西遼於遼為疏族又僻處遐荒視後梁之偏安江陵等耳兹倣其例於金天㑹四年另置一格於金格之下御定歴代紀事年表卷八十九
+  hash: sha256:95959a62f8eddfe277e468a4a226f16ee04aeb8e797e2dff42d10ecc48c6431c
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_085-1a, image: WYG0390/WYG0390-0693a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_085.txt
+hash: sha256:0e77be49f5970bf0929527c568b24e2c6afec414575e467d71c2e1238460a45a

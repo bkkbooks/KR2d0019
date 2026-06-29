@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷五十五起甲寅梁武帝中火通六年魏孝武帝永熙三年東魏孝靜帝夫平元年止己巳梁武帝太清三年魏文帝大統十五年東魏孝靜帝武定七年凡十六年表例說臣之樞謹按自宋暨梁代已三易俱都建康北魏世相承襲自孝武帝西入關依宇文氏為西魏而高歡立淸河王善見洛陽為東魏由是魏分東西矣因各為立表御定歴代紀事年表卷五十五
+  hash: sha256:917f97917565e9586202d1c84462b1ed45963a01b171c49b7ca0cc2ca9a1ed0d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_052-1a, image: WYG0389/WYG0389-0375a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷五十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_052.txt
+hash: sha256:ef60c979161fa2fb68ab8cd51ec661ceff8b13319273ae1bbfd4382d11e1e7ac

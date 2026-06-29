@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷五起庚子殷王盤庚元祀止戊寅殷王紂三十有二祀凡二百七十九年表例説臣之樞謹按是卷殷王小乙二十六祀古公亶父自豳遷岐改號曰周國勢寖昌八百之祚實肇基於此故自古公以及王季文王凡其生卒𫝊國見於前編者悉載本格之内而表年以紀事則自西伯昌始也御定歴代紀事年表卷五
+  hash: sha256:79d2b1760b96280c2dfad130b3262543d0870796981ee325cee9f621053c57de
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_004-1a, image: WYG0387/WYG0387-0072c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_004.txt
+hash: sha256:442ceda301dad14808df41f754e55e2cd8edf28b0433671dc3426b826c3cd089

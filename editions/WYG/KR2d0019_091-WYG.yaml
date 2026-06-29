@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/91
+seq: 91
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十五起乙酉宋理宗寳慶元年止癸巳宋理宗紹定六年凡九年表例説見第九十四卷御定歴代紀事年表卷九十五
+  hash: sha256:8b190c85e39b74c43f3a85ca0e3f398d397d11e09c66077799616d6a44f30cb1
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_091-1a, image: WYG0390/WYG0390-0908a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十五
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_091.txt
+hash: sha256:ed678f3e28b2f5870904a96d020b23b2918cd9812cdc0cd6c259d49610bcef89

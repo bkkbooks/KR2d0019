@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/38
+seq: 38
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十一起丁丑晉元帝建武元年止甲辰晉康帝建元二年凡二十八年表例說臣之樞謹按元帝為東晉之始故建武元年方即晉王位照綱目例即大書中宗元皇帝不欲使晉曠年無君且以明正統之有在也涼自張軌以來翊戴晉室晉書存之列傳而不入載記故年表附於晉王侯格內至是張實不從中興正朔而於其國中自用愍帝建興年號故綱目等於僭國而分注之今從其例書涼張氏自建武元年始御定歷代紀事年表卷四十一
+  hash: sha256:58dc15f058e2b2fb09377177949f88e27d7cdc51dc1b9723c29302f362f60886
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_038-1a, image: WYG0388/WYG0388-0782a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_038.txt
+hash: sha256:1bec08cf975fd92872786ac7ed2eefc9ae37c3b38334698e1773e79a723de64d

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/39
+seq: 39
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷四十二起乙巳晉穆帝永和元年止壬申晉簡文帝咸安二年凡二十八年表例說臣之樞謹按永和以後前凉張駿及重華𤣥倩時稱王號時稱公爵各隨其所稱書之御定歷代紀事年表卷四十二
+  hash: sha256:34ea05ddb1cb8e8abb68b81d3d929fb58058d432caeba9ee817353de0cddcbf6
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_039-1a, image: WYG0388/WYG0388-0814a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_039.txt
+hash: sha256:f7eb1740e68e5a1f417b0e0614d65332d097768eb0685b1b8bc292562d05cab4

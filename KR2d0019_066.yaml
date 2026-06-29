@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/66
+seq: 66
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷七十起丁未唐文宗太和元年止己卯唐宣宗大中十三年凡三十三年表例說見第六十六及六十七六十八卷御定歷代紀事年表卷七十
+  hash: sha256:92932d4612136f1ab5243c44889b7736fe352e9a4d6978a8e824d9c814a8468d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_066-1a, image: WYG0390/WYG0390-0026c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷七十
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_066.txt
+hash: sha256:4fa7c23f04e289d3ebb5fb1dd43af47839db1e571eb80e2a09e5458e19130e8e

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/46
+seq: 46
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷四十九起乙巳宋明帝泰始元年魏文成帝和平六年年止己未宋順帝昇明三年四月魏孝文帝太和三正月凡十四年有奇表例説見第四十六卷御定歴代紀事年表卷四十九
+  hash: sha256:c91ba635dac7697f8b0b146f3203639b3a2f46e789cbaf05a4ecdd3397449590
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_046-1a, image: WYG0389/WYG0389-0148a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷四十九
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_046.txt
+hash: sha256:cc994fa6a44b73f75f52368a670a8331da9feb555cec72fb91cff7bc5a6e072c

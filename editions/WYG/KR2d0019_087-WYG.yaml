@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/87
+seq: 87
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十一起辛亥宋髙宗紹興元年止庚申宋髙宗紹興十年凡十年表例説臣之樞謹按劉豫以金命為齊帝越八年金復廢之廢置皆由於金故附見金格張邦昌亦為金所立仍載入宋格者邦昌甫即楚帝位不旋踵為宋臣與劉豫之僭號八年者異矣故異其例御定歴代紀事年表卷九十一
+  hash: sha256:3477bb840f884d67b6915d4268fe71da1de3bfd76850e4f0bfe90417df1e7c7e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_087-1a, image: WYG0390/WYG0390-0766c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_087.txt
+hash: sha256:1576624b19dcb2fc8555f352d67529e9ec02a35b436d0e5a996ca2fbc0af07fa

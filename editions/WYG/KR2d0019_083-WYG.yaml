@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/83
+seq: 83
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷八十七起戊寅宋哲宗元符元年止甲午宋徽宗政和四年凡十七年表例説見第八十三及八十四八十五卷御定歴代紀事年表卷八十七
+  hash: sha256:d2ff0c5994d7a1157c4ff78cdb8601f1b0b5ef306d785accd5d5bbd3560c7780
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_083-1a, image: WYG0390/WYG0390-0633a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_083.txt
+hash: sha256:847093a0013d69f20c8beef489e3af87ab41d33d76f7ff2b8da53d1f7310e1cf

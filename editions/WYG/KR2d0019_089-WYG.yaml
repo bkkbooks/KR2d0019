@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/89
+seq: 89
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷九十三起乙酉宋孝宗乾道元年止乙丑宋寧宗開禧元年凡四十一年表例説見第八十三卷御定歴代紀事年表卷九十三
+  hash: sha256:8bc8d3a7f3a6c5e7c1286488fe1f9ec699168e6e857d5a435836eac9d2072c0a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_089-1a, image: WYG0390/WYG0390-0835a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷九十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_089.txt
+hash: sha256:33a3a5240d765e31b0fd7c05e7d5bd25153bd2ea96374381b1530edb7f883884

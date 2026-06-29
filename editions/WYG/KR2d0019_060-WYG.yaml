@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/60
+seq: 60
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷六十四起甲申唐中宗嗣聖元年止壬子唐睿宗太極元年凡二十九年表例說臣之樞謹按唐武后稱制與漢呂后王莽皆綱目凡例所謂簒位干統而不及傳世者也通鑑仍唐史本紀髙宗之後即以武后光宅紀元自後盡用武氏年號今照綱目止紀中宗嗣聖之年分注武氏年號於其下武后天授元年當中宗嗣聖七年改國號周用周厯以十一月為歲首稱正月十二月為臘月春正月為春一月通鑑因之綱目則仍以建寅月為嵗首書春正月不予武后之得改周正也今從綱目御定歴代紀事年表卷六十四
+  hash: sha256:7280f56602bd729b5f79233524d8683f828d0892843b8c8b6cab16ceb73ca432
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_060-1a, image: WYG0389/WYG0389-0709a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十四
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_060.txt
+hash: sha256:ac8e3dc08474e138d2e50c471c15ff14f216114b12604101787e14b5a2c4b630

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷十一起癸卯周頃王元年止庚午周定王十有六年凡二十八年表例説見第八卷御定歴代紀事年表卷十一
+  hash: sha256:b04b7b5fef0cb34754e3d1132669fe05d3cf8ab7ed834a8ada581cfa28df85a5
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_010-1a, image: WYG0387/WYG0387-0270c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷十一
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_010.txt
+hash: sha256:155af4bee0142533d5894e04c64040330ca73175ce752fee1b95e591dbd60ada

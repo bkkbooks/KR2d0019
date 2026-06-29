@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/58
+seq: 58
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷六十二起丁亥唐太宗貞觀元年年止己酉唐太宗貞觀二十三凡二十三年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷六十二
+  hash: sha256:3549e52c530add792d54104521181f6fda9254ac172b5a89543deaeee59507e9
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_058-1a, image: WYG0389/WYG0389-0636c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十二
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_058.txt
+hash: sha256:4663c5f44ed19212ef462effa78752f579948000a83ff28abbb54f12c1022be1

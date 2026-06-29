@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷十七起丙寅周元王元年止丁丑周威烈王二十有二年凡七十二年表例說臣之樞謹按史記因秦記起周元王元年表魏韓趙楚燕齊之事曰六國年表但魏韓趙至威烈王二十三年始受命為諸侯建國號相去尚七十餘年且晉主猶存史表列魏韓趙而附晉事於魏格似亦未安今仍存晉格載魏韓趙之事於其中至威烈王二十三年方為三國置格庶不沒其實云貞定王元年左傳已訖自是至威烈王二十二年紀事悉本前編御定歷代紀事年表卷十七
+  hash: sha256:2fe3b5e728421fac62a7707d7df18c84000beeef8a3c29d34fefd7928f8a8660
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_015-1a, image: WYG0387/WYG0387-0494c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷十七
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_015.txt
+hash: sha256:214b86d32ece734bbe39da4aa9405cf10d7d2be9280b37ae0f4754554d72b14c

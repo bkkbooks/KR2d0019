@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/59
+seq: 59
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷六十三起庚戌唐髙宗永嶶元年止癸未唐髙宗𢎞道元年凡三十四年表例說見第二十一及二十二二十三卷御定歴代紀事年表卷六十三
+  hash: sha256:6dccb72c2f5cd69f4d75ccdb71cd7f4f90f4ee4080f7f9ebe54fb52fb4e6f92c
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_059-1a, image: WYG0389/WYG0389-0681c.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷六十三
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_059.txt
+hash: sha256:cb134d048931d59fc215f4b2ce2afe3aea48ef6b81265ecfdf47850c8c0df0b3

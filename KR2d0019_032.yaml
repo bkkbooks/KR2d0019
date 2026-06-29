@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/krp/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歷代紀事年表卷三十四起戊申漢靈帝建寧元年止己巳漢靈帝中平六年凡二十二年表例說臣之樞謹按靈帝在位王室多故劉焉挾姦樹議改置牧伯於是焉牧益州州任始重已而袁紹取冀州劉表制荆州各懷自擅之私曹操據兗遂謀篡竊漢之殄滅厲階於此故自中平五年特表州牧厥後唐表藩鎮做此御定歷代紀事年表卷三十四
+  hash: sha256:8a2f0c53f07630b0c22e534964a45cf4234292179ad1a5519bf8bd083f77a5c4
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_032-1a, image: WYG0388/WYG0388-0483a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷三十四
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_032.txt
+hash: sha256:7b5bb226c460232b222b7473566a37dfbb0654719e17083fdbabfc3b1f2d93d1

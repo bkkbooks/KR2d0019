@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2d0019/WYG/v1/juan/82
+seq: 82
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書御定歴代紀事年表卷八十六起戊午宋神宗元豐元年止丁丑宋哲宗紹聖四年凡二十年表例説見第八十三及八十四八十五卷御定歴代紀事年表卷八十六
+  hash: sha256:1e261ba60def2a19ad6e72f591f3ad04d9f778714613c256c065517d1d0afd0b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_082-1a, image: WYG0390/WYG0390-0598a.png}
+metadata:
+  title: 御定歷代紀事年表
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:28:53.493139'
+  juan_title: 卷八十六
+  source:
+    repository: kanripo
+    path: KR2d0019/KR2d0019_082.txt
+hash: sha256:2e0b26c290c25df300ba677f9b063d6fdc9d6e1e8a83e0970fd0a232e4d77a85
