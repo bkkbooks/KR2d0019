@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷八十六起戊午宋神宗元豐元年止丁丑宋哲宗紹聖四年凡二十年表例說見第八十三及八十四八十五卷御定歷代紀事年表卷八十六
-  hash: sha256:1a04ec22ff64baf0f11e64a37e4c62f5433b88c04a089410329e5e0afadc1e47
+  text: 欽定四庫全書御定歴代紀事年表卷八十六起戊午宋神宗元豐元年止丁丑宋哲宗紹聖四年凡二十年表例説見第八十三及八十四八十五卷御定歴代紀事年表卷八十六
+  hash: sha256:1e261ba60def2a19ad6e72f591f3ad04d9f778714613c256c065517d1d0afd0b
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_082-1a, image: WYG0390/WYG0390-0598a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_082.txt
-hash: sha256:f4ef589a70c5b52bef49ee0a7650adee6c470bc58fc1dad89c79af6276ce128c
+hash: sha256:06670503634d4b3ccde1d5bb6641e274cb781fc2346dc9209a9d2a5afe84bb68

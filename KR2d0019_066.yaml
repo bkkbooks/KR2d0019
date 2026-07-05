@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷七十起丁未唐文宗太和元年止己卯唐宣宗大中十三年凡三十三年表例說見第六十六及六十七六十八卷御定歷代紀事年表卷七十
-  hash: sha256:92932d4612136f1ab5243c44889b7736fe352e9a4d6978a8e824d9c814a8468d
+  text: 欽定四庫全書御定歴代紀事年表卷七十起丁未唐文宗太和元年止己夘唐宣宗大中十三年凡三十三年表例説見第六十六及六十七六十八卷御定歴代紀事年表卷七十
+  hash: sha256:869ddf2f6c177dc2803051c799d319f451b5d12d6ebad6202ce1b6ddded23943
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_066-1a, image: WYG0390/WYG0390-0026c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_066.txt
-hash: sha256:4fa7c23f04e289d3ebb5fb1dd43af47839db1e571eb80e2a09e5458e19130e8e
+hash: sha256:77e54d808aa03fbaab6f342f29052336beb452b0e2d5b82db9bdd6e18d3376ab

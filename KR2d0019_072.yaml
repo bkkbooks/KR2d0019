@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷七十六起庚寅唐明宗長興元年止乙未唐主從珂清泰二年凡六年表例說見第七十三卷御定歷代紀事年表卷七十六
-  hash: sha256:c62c0fd4c2337ae20b14bf3f25766a0e2a4afec80b51f6064b7b0b558e2403de
+  text: 欽定四庫全書御定歴代紀事年表卷七十六起庚寅唐明宗長興元年止乙未唐主從珂清泰二年凡六年表例説見第七十三卷御定歴代紀事年表卷七十六
+  hash: sha256:0b741c6cd7332b65a8ca5fc326ef1a58a82ef63f72156297b48b8f43dfebf741
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_072-1a, image: WYG0390/WYG0390-0249a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_072.txt
-hash: sha256:adb2c4b9a6cf75b931a602b0adaf24f08333ec555a22b8ac50b921359c0576bb
+hash: sha256:70369b13cbb4d5697315b52138cf1412ccedda99ec330c2f20d9519c443a9a84

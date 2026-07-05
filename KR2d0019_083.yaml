@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷八十七起戊寅宋哲宗元符元年止甲午宋徽宗政和四年凡十七年表例說見第八十三及八十四八十五卷御定歷代紀事年表卷八十七
-  hash: sha256:cbe02d7d2fdb79eea10396d467076eee6890752a3cde790fcce89b1364ce9de6
+  text: 欽定四庫全書御定歴代紀事年表卷八十七起戊寅宋哲宗元符元年止甲午宋徽宗政和四年凡十七年表例説見第八十三及八十四八十五卷御定歴代紀事年表卷八十七
+  hash: sha256:d2ff0c5994d7a1157c4ff78cdb8601f1b0b5ef306d785accd5d5bbd3560c7780
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_083-1a, image: WYG0390/WYG0390-0633a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_083.txt
-hash: sha256:0a1eb29887239048ae190fb91c70c8a9eb6158e68e2de74e04347b2b0aade7bc
+hash: sha256:8cf14a454a23bd3015ce3b8ce94eb5d0b703f0d3c2ddd0956e6bedaa33352d29

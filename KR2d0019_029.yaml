@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷三十一起己丑漢和帝永元元年止己未漢安帝元初六年凡三十一年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷三十一
-  hash: sha256:d80a2614ce5bc980af996f2fcc767bdd73d8023a2321f5b8f93b1e36be54ea59
+  text: 欽定四庫全書御定歴代紀事年表卷三十一起己丑漢和帝永元元年止己未漢安帝元初六年凡三十一年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷三十一
+  hash: sha256:eef1fac69d4077614112bb87f0dbc350d8e339c14f702ffdb83b31645c75502c
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_029-1a, image: WYG0388/WYG0388-0359a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_029.txt
-hash: sha256:594f64ffd95bad5dd36a9a877df1e950bf5bc204b5c623feedad21c225b8a7ca
+hash: sha256:e26982b44e8be87c198c6e8d9e3b54f45575c37b2416af7587e5dbd5f066b6aa

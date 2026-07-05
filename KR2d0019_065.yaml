@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷六十九起乙酉唐順宗永貞元年二月止丙午唐敬宗寶厯二年凡二十一年有竒表例說見第六十六及六十七六十八卷御定歷代紀事年表卷六十九
-  hash: sha256:6ad11ecdfa77100424da7c246e2a84aa05692bbf47bd4013bb8d6c502dc54be5
+  text: 欽定四庫全書御定歴代紀事年表卷六十九起乙酉唐順宗永貞元年二月止丙午唐敬宗寶厯二年凡二十一年有竒表例説見第六十六及六十七六十八卷御定歴代紀事年表卷六十九
+  hash: sha256:ed9b1335e88b18c976999e1c9470bff2b2a123b2eddf04d7b89bd8eba18aebda
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_065-1a, image: WYG0389/WYG0389-0904c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_065.txt
-hash: sha256:e1fc3e12439385a94c383af8d21ed197d228e4e99e9a3f7b585b38ebdfb771f7
+hash: sha256:50936b3eb6f1f819c99997c83fc24da140194aa944ce58cf65a877cee69347f8

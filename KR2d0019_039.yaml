@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷四十二起乙巳晉穆帝永和元年止壬申晉簡文帝咸安二年凡二十八年表例說臣之樞謹按永和以後前凉張駿及重華𤣥倩時稱王號時稱公爵各隨其所稱書之御定歷代紀事年表卷四十二
-  hash: sha256:34ea05ddb1cb8e8abb68b81d3d929fb58058d432caeba9ee817353de0cddcbf6
+  text: 欽定四庫全書御定歴代紀事年表卷四十二起乙巳晉穆帝永和元年止壬申晉簡文帝咸安二年凡二十八年表例説臣之樞謹按永和以後前凉張駿及重華𤣥倩時稱王號時稱公爵各隨其所稱書之御定歴代紀事年表卷四十二
+  hash: sha256:11d4e4595431a81c46e981096327e1d1e34f0c452fbe5131d1b529da19121091
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_039-1a, image: WYG0388/WYG0388-0814a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_039.txt
-hash: sha256:f7eb1740e68e5a1f417b0e0614d65332d097768eb0685b1b8bc292562d05cab4
+hash: sha256:f0d5f780a01115d4ce38560a8497abbf88f0dccca4b5d725a7ba3f0944e96566

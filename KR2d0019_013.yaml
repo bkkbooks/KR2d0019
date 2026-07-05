@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷十五超壬午周敬王元年止壬寅周敬王二十有一年凡二十一年表例說見第八卷御定歷代紀事年表卷十五
-  hash: sha256:0981b243d2602b8dd2c710b2c9679dcac6de2c992ea76b255b3c15d1e0dd0852
+  text: 欽定四庫全書御定歴代紀事年表卷十五超壬午周敬王元年止壬寅周敬王二十有一年凡二十一年表例説見第八卷御定歴代紀事年表卷十五
+  hash: sha256:c5bbb10d9fd31d99aa9e9b55a282105ad052324168eb4841038453459ec8b8f0
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_013-1a, image: WYG0387/WYG0387-0404a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_013.txt
-hash: sha256:2a7c15d09bd44fb8166321cbd0a78e89f295d54612d25e4f526158766de65d66
+hash: sha256:2d798f6cc8cee381df02b2ff30b68443e76b6cd74bf6d04be7a52e7030375d70

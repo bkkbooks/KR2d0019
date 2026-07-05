@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷四十八起辛卯宋文帝元嘉二十八年魏太武帝正平元年止甲辰宋孝武帝大明八年魏文成帝和平五年凡十四年表例說見第四十六卷御定歷代紀事年表卷四十八
-  hash: sha256:1694b7740ddf817885c3b28e9e55c989ecc276b369431d8295d53c63f6072733
+  text: 欽定四庫全書御定歴代紀事年表卷四十八起辛卯宋文帝元嘉二十八年魏太武帝正平元年止甲辰宋孝武帝大明八年魏文成帝和平五年凡十四年表例説見第四十六卷御定歴代紀事年表卷四十八
+  hash: sha256:b3d932f46e68744fbcdbbaa80360b66c39c23a15a2bcc166b3ddf2ac3957c551
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_045-1a, image: WYG0389/WYG0389-0125a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_045.txt
-hash: sha256:d4e1836b63f99d29f17156a811f02c033a2f2afe8a6aea4b24afb8b73cc572e1
+hash: sha256:428243ed1ae0a5ccd81df299b6e5cc1d6b9b08857262325aba2f63056b18eae1

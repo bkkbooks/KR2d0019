@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷八十二起丁丑宋太宗太平興國二年止癸卯宋真宗咸平六年凡二十七年表例說臣之樞謹按太宗太平興國四年諸國諸鎮盡平惟遼雄據朔方至下卷真宗時澶淵盟後宋與遼號稱兄弟之國倣三國魏吳例紀遼事于次格御定歷代紀事年表卷八十二
-  hash: sha256:df4861b737fe8e3cd393ebed38d14e9fd2b2d4c97e7664130da36b0bf9c68cb7
+  text: 欽定四庫全書御定歴代紀事年表卷八十二起丁丑宋太宗太平興國二年止癸卯宋真宗咸平六年凡二十七年表例説臣之樞謹按太宗太平興國四年諸國諸鎮盡平惟遼雄據朔方至下卷真宗時澶淵盟後宋與遼號稱兄弟之國倣三國魏吴例紀遼事于次格御定歴代紀事年表卷八十二
+  hash: sha256:b594583f89e0b31bc9eb697df4ed0207630bb802b515a43f629d879f2b129040
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_078-1a, image: WYG0390/WYG0390-0470a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_078.txt
-hash: sha256:bcbae778aced8fe4a657c79f1b33f98c4d8f18b8b336abff9f59c03b54fd819c
+hash: sha256:e9bc81fbeff4aaee1ea6914df49f6026707fe762944cb666fcbb3b899d3c9aa6

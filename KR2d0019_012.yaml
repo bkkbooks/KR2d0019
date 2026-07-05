@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷十三起庚寅周靈王元年止丙辰周靈王二十冇七年凡二十七年表例說臣之樞謹按聖人生卒關於天下後世故孔子以靈王二十一年庚戌生於魯而特表於王朝之上其諸弟子姓名則照金氏前編附見各國之末云御定歷代紀事年表卷十三
-  hash: sha256:4d61cce5cb45b96d0904cffea8783ef37d45d35b196eaee4f74ce84e2e77522c
+  text: 欽定四庫全書御定歴代紀事年表卷十三起庚寅周靈王元年止丙辰周靈王二十冇七年凡二十七年表例説臣之樞謹按聖人生卒闗於天下後世故孔子以靈王二十一年庚戌生於魯而特表於王朝之上其諸弟子姓名則照金氏前編附見各國之末云御定歴代紀事年表卷十三
+  hash: sha256:f6fb8ec8036160699cc81e30d1c1acd1acab39f9ec6e8be9dab025a2dcc60d9d
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_012-1a, image: WYG0387/WYG0387-0351c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_012.txt
-hash: sha256:c5875410bd5ca3a93b0a2a451dfac18fe43b4d206fb280050cdf7b2466c6aa3d
+hash: sha256:9ee43aa8a8e67891328903f4290242597e6b42accae7057ed59bd181c65b0777

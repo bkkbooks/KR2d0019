@@ -12,7 +12,6 @@ markers:
 
       ', id: KR2d0019_krp_078-bkkkrnewl2}
   - {type: line-break, offset: 6, content: '', id: KR2d0019_WYG_078-1a02}
-  - {type: substitution, offset: 8, original: 歴, replacement: 歷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4508}}
   - {type: 'kr:newline', offset: 18, content: '
 
       ', id: KR2d0019_krp_078-bkkkrnewl3}
@@ -26,7 +25,6 @@ markers:
       ', id: KR2d0019_krp_078-bkkkrnewl4}
   - {type: line-break, offset: 45, content: '', id: KR2d0019_WYG_078-1a04}
   - {type: indent, offset: 45, content: 　　, id: KR2d0019_krp_078-bkkind3}
-  - {type: substitution, offset: 47, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
   - {type: 'kr:newline', offset: 48, content: '
 
       ', id: KR2d0019_krp_078-bkkkrnewl5}
@@ -45,7 +43,6 @@ markers:
       ', id: KR2d0019_krp_078-bkkkrnewl7}
   - {type: line-break, offset: 86, content: '', id: KR2d0019_WYG_078-1a07}
   - {type: indent, offset: 86, content: 　　　, id: KR2d0019_krp_078-bkkind6}
-  - {type: substitution, offset: 96, original: 吴, replacement: 吳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3154}}
   - {type: 'kr:newline', offset: 104, content: '
 
       ', id: KR2d0019_krp_078-bkkkrnewl8}
@@ -595,9 +592,8 @@ markers:
 
       ', id: KR2d0019_krp_078-bkkkrnewl157}
   - {type: line-break, offset: 104, content: '', id: KR2d0019_WYG_078-68b08}
-  - {type: substitution, offset: 106, original: 歴, replacement: 歷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4508}}
   - {type: 'kr:newline', offset: 116, content: '
 
       ', id: KR2d0019_krp_078-bkkkrnewl158}
   back: []
-hash: sha256:0a337003a63df49d81e521aa8ab0a639211f670ae98cd7ff382543d7a3562fe1
+hash: sha256:20b9f50b3672de4f72ad87f3995c121385269a13e8d6c41042f9c63ae6e3638c

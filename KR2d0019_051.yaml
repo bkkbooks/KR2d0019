@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷五十四起丁未梁武帝大通元年魏孝明帝孝昌三年止癸丑梁武帝中大通五年魏孝武帝永熙二年凡七年表例說見第四十六卷御定歷代紀事年表卷五十四
-  hash: sha256:2a33a92535f331391545229781d26ee9745d35c3c27d45aec4593a5bd3d01601
+  text: 欽定四庫全書御定歴代紀事年表卷五十四起丁未梁武帝大通元年魏孝明帝孝昌三年止癸丑梁武帝中大通五年魏孝武帝永熈二年凡七年表例説見第四十六卷御定歴代紀事年表卷五十四
+  hash: sha256:ba3b798856565d3021d99422d40da7269e8aa9e233a6fe9618d2e6f76a624ec3
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_051-1a, image: WYG0389/WYG0389-0336a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_051.txt
-hash: sha256:ee5951c67907c55b57799869683681ca055168136e22d57d13275a99eb108a8e
+hash: sha256:7fe7811d978a80688f360deff87d36bd08e0efc850687b32b32ed70466255522

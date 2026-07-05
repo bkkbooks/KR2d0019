@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷八十三起甲辰宋真宗景德元年止丁丑宋仁宗景祐四年凡三十四年表例說臣之樞謹按續通鑑綱目所載遼事頗略今採遼史中有關政理者增入至於官號則從其本國之稱以備一代之制云金表紀事例同御定歷代紀事年表卷八十三
-  hash: sha256:fe85f0f8a312ba3f66305af327b6bf599b38c5ac20ffd0e30a1aac9e0c3b943a
+  text: 欽定四庫全書御定歴代紀事年表卷八十三起甲辰宋真宗景徳元年止丁丑宋仁宗景祐四年凡三十四年表例説臣之樞謹按續通鑑綱目所載遼事頗畧今採遼史中有闗政理者增入至於官號則従其本國之稱以備一代之制云金表紀事例同御定歴代紀事年表卷八十三
+  hash: sha256:b97bc89889049cc8748a645798c47ac018745531f650d84771291c2881fa5bb3
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_079-1a, image: WYG0390/WYG0390-0504c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_079.txt
-hash: sha256:c378d76a2817fa8fdf0af9c5246e35d026f21edae6c949fbbde901c68fd2ee71
+hash: sha256:03e0f1f11d2de44c45c3d6bbf12c9ab395dd3a0360720d031c95327090cd6215

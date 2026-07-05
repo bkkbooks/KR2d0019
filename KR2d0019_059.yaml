@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歷代紀事年表卷六十三起庚戌唐髙宗永嶶元年止癸未唐髙宗𢎞道元年凡三十四年表例說見第二十一及二十二二十三卷御定歷代紀事年表卷六十三
-  hash: sha256:bf443adb7707cda26af65883ba94146bb8fd55cd0e4ba038d5e403364d8b6c60
+  text: 欽定四庫全書御定歴代紀事年表卷六十三起庚戌唐髙宗永嶶元年止癸未唐髙宗𢎞道元年凡三十四年表例說見第二十一及二十二二十三卷御定歴代紀事年表卷六十三
+  hash: sha256:6dccb72c2f5cd69f4d75ccdb71cd7f4f90f4ee4080f7f9ebe54fb52fb4e6f92c
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_059-1a, image: WYG0389/WYG0389-0681c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_059.txt
-hash: sha256:a80bf96909483a22a38af4ebccd79d55661ad72dc7aa799c79619ecac5e464ac
+hash: sha256:e3e7c9bcd7a89430216f79059660d15ddff28dfcbc201729790c8fffe6328dfe
