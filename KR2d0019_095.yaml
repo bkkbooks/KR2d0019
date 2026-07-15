@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷九十九起壬子元仁宗皇慶元年止庚寅元順帝至正十年凡三十年表例説見第九十八卷御定歴代紀事年表卷九十九
-  hash: sha256:7811883408f4308202c1bef37edcaa758585c77568a73e4c3f22d8e9fddc64ea
+  text: 欽定四庫全書御定歷代紀事年表卷九十九起壬子元仁宗皇慶元年止庚寅元順帝至正十年凡三十年表例説見第九十八卷御定歷代紀事年表卷九十九
+  hash: sha256:c01c463b06d182cfe3fa0a9874d5c2738eee34a8e233189b34ea837a87d75182
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_095-1a, image: WYG0391/WYG0391-0120a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_095.txt
-hash: sha256:6ca879db2b1768729c1f50cf63595c0be8716c73088aedc1f3f4d92ba6cb5b4d
+hash: sha256:42bbc4bef28da9579cff020c64088ab6ba2f2958c87991564a11cee343083986

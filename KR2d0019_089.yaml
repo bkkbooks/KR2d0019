@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷九十三起乙酉宋孝宗乾道元年止乙丑宋寧宗開禧元年凡四十一年表例説見第八十三卷御定歴代紀事年表卷九十三
-  hash: sha256:8bc8d3a7f3a6c5e7c1286488fe1f9ec699168e6e857d5a435836eac9d2072c0a
+  text: 欽定四庫全書御定歷代紀事年表卷九十三起乙酉宋孝宗乾道元年止乙丑宋寧宗開禧元年凡四十一年表例説見第八十三卷御定歷代紀事年表卷九十三
+  hash: sha256:1047c3f001ac9ccbe306f939ed73c7a0cd716937fa80878f59be481522987695
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_089-1a, image: WYG0390/WYG0390-0835a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_089.txt
-hash: sha256:ac94157bffcef9d800264c7d9ad70fa185372e6924ccd256a104ce4035e63dce
+hash: sha256:8c93cf22e01135e84f1b33a7ad4d9f81bab60e0b221e01fedec55d4d4c73bc87

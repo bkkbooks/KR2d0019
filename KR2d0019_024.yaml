@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷二十六起丙辰漢宣帝元康元年止壬辰漢成帝建始四年凡三十七年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷二十六
-  hash: sha256:67031050cc72a9ff104b775519cdf50aecac2a4f81c9c52f8ce5a38f865d8807
+  text: 欽定四庫全書御定歷代紀事年表卷二十六起丙辰漢宣帝元康元年止壬辰漢成帝建始四年凡三十七年表例説見第二十一及二十二二十三卷御定歷代紀事年表卷二十六
+  hash: sha256:2ad82581ab902cb0a1962efce124439fb9bbe45d20d9e2f1e9ea66c8d52399e9
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_024-1a, image: WYG0388/WYG0388-0090a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_024.txt
-hash: sha256:76a291baa49bbae10fa540c0db57b66a4a2e1bfcab621d49dcd98eaffe556f50
+hash: sha256:5785840b33242e16b448f541fd9f1b8d007a7de7267489a9feb9d717f180981a

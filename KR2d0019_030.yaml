@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷三十二起庚申漢安帝永寜元年止丙戌漢質帝本初元年凡二十七年表例説見第二十一及二十二二十三卷御定歴代紀事年表卷三十二
-  hash: sha256:955bf0b3c846bcf26764135f7ec048126de81495b5414ab95b2b361a705c563b
+  text: 欽定四庫全書御定歷代紀事年表卷三十二起庚申漢安帝永寧元年止丙戌漢質帝本初元年凡二十七年表例説見第二十一及二十二二十三卷御定歷代紀事年表卷三十二
+  hash: sha256:1b61ad82244a21569a0cfe4bef149e9e8d48902c77cd880c623efe38d5f26334
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_030-1a, image: WYG0388/WYG0388-0405c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_030.txt
-hash: sha256:1b31a76220b1ad4496865c0ed3b3b3ec19353d4ed09a520480a13b559a4a273b
+hash: sha256:751f6980f7174a152c3fd571c7c8a94e65c4c35b6452ec6d48b435a503cf28b7

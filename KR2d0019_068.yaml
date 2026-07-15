@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷七十二起乙酉唐昭宗龍紀元年三止丁卯唐昭宣帝天祐四年月凡十八年有奇表例説見第六十七及六十八卷御定歴代紀事年表卷七十二
-  hash: sha256:3f65126d39336532ef6b6e71f6986da2fd27c6ecdb4112488d3be9731d45bc61
+  text: 欽定四庫全書御定歷代紀事年表卷七十二起乙酉唐昭宗龍紀元年三止丁卯唐昭宣帝天祐四年月凡十八年有奇表例説見第六十七及六十八卷御定歷代紀事年表卷七十二
+  hash: sha256:240bcc36eef77e000d69f797480e5ee60b19642b0491098041f45b19e6e2e296
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_068-1a, image: WYG0390/WYG0390-0119c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_068.txt
-hash: sha256:8a3715c73cd64565696e62e7ed38a662d2c5fd71fd837301e40298b18453f26e
+hash: sha256:3fcdce6562d4193606cf9c673ddd46bb7033ef4de2c60b41cfa88d1aa5cd85c5

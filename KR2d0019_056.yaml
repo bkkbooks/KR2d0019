@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷六十起庚戌隋文帝開皇十年止戊寅隋恭帝侑義寧二年四月凡十八年有奇表例説見第二十一及二十二二十三卷御定歴代紀事年表卷六十
-  hash: sha256:bd19c40f73e90143ee091187aea8b3283f55807073d9d821bf385aca21f4b24d
+  text: 欽定四庫全書御定歷代紀事年表卷六十起庚戌隋文帝開皇十年止戊寅隋恭帝侑義寧二年四月凡十八年有奇表例説見第二十一及二十二二十三卷御定歷代紀事年表卷六十
+  hash: sha256:bd7a483ed920cf66ffeb6ddfd4ae8da1b0c5d26e0b4007c89f33762a6b3a01a1
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_056-1a, image: WYG0389/WYG0389-0541c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_056.txt
-hash: sha256:04e3f3c8d22f6e5f8dd9f963e90095aeb45d199b15806b0d3804602cb7f301e5
+hash: sha256:020c7ed3b2a84bad157e6cb1bb5e7f2c556792bf908c4758f3b77c0baf1b0d78

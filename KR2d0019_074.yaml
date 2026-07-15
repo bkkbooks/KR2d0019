@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷七十八起癸卯晉主重光天福八年止丙午晉主重貴開運三年凡四年表例說御定歴代紀事年表卷七十八
-  hash: sha256:7f64885f652ecbbe0f54f3a38bcc07b3d7639b7cd2122760425d6479dd3dfa50
+  text: 欽定四庫全書御定歷代紀事年表卷七十八起癸卯晉主重光天福八年止丙午晉主重貴開運三年凡四年表例説御定歷代紀事年表卷七十八
+  hash: sha256:e2de1d1702a463a1eace0e9d5f5eff024db18ab5765b477c0cde4d894f351223
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_074-1a, image: WYG0390/WYG0390-0336a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_074.txt
-hash: sha256:8b37a1b59d88006c08351479fd85aa60e86a7324ca27e4a6c9145cb7aaa72e13
+hash: sha256:3f1341f8d1acba595536eb450c8ffc0cb47fb254ea332529d8e04ead3e05a560

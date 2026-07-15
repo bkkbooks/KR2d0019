@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷九十二起辛酉宋髙宗紹興十一年止甲申宋孝宗隆興二年凡二十四年表例說臣之樞謹按宋自太祖傳位於弟子孫不得繼大統者凡百八十餘年迨髙宗以公天下之心擇太祖之後而立之乃得孝宗之賢自是以後嗣位者皆太祖之裔云詳具第八十一卷世系圖御定歴代紀事年表卷九十二
-  hash: sha256:3a3b1d3beaf0987f965a1e8c4f964ff02f1d4e7f85342423b95e767cf42fccca
+  text: 欽定四庫全書御定歷代紀事年表卷九十二起辛酉宋髙宗紹興十一年止甲申宋孝宗隆興二年凡二十四年表例説臣之樞謹按宋自太祖傳位於弟子孫不得繼大統者凡百八十餘年逮髙宗以公天下之心擇太祖之後而立之乃得孝宗之賢自是以後嗣位者皆太祖之裔云詳具第八十一卷世系圖御定歷代紀事年表卷九十二
+  hash: sha256:43aff3145536fca9541eedfd033247786d84fa32cb002f48cd90da333ea51ca4
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_088-1a, image: WYG0390/WYG0390-0810a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_088.txt
-hash: sha256:cdc53eb89e4d38b00c29f1b383e76b3b3019fe70eb4a4e4aef274c42f5a53968
+hash: sha256:28ef73eb7b8666caeb5723281da6355fedd978dc4b68c60c657ee696ea8bc160

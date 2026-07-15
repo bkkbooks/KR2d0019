@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷八十九起甲辰宋徽宗宣和六年止丁未宋欽宗靖康二年四月凡三年有竒表例説臣之樞謹按遼天祚以保大五年亡於金而西遼耶律達實稱帝但西遼於遼為疏族又僻處遐荒視後梁之偏安江陵等耳兹倣其例於金天㑹四年另置一格於金格之下御定歴代紀事年表卷八十九
-  hash: sha256:95959a62f8eddfe277e468a4a226f16ee04aeb8e797e2dff42d10ecc48c6431c
+  text: 欽定四庫全書御定歷代紀事年表卷八十九起甲辰宋徽宗宣和六年止丁未宋欽宗靖康二年四月凡三年有竒表例説臣之樞謹按遼天祚以保大五年亡於金而西遼耶律達實稱帝但西遼於遼為疏族又僻處遐荒視後梁之偏安江陵等耳兹倣其例於金天會四年另置一格於金格之下御定歷代紀事年表卷八十九
+  hash: sha256:5e3c8a76838bb435f9bfc4c00aa1b9770779c1d8dbec39f6d0691836d91161ab
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_085-1a, image: WYG0390/WYG0390-0693a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_085.txt
-hash: sha256:579cadecbb7d6e6f523d3004a2188b3077a72b92dc28e9cb8e0989af34887c4e
+hash: sha256:6c246ce1f44cc5b90155b4f174ae8779c43e877a678bf801fc401b28d1aa719b

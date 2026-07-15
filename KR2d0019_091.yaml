@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷九十五起乙酉宋理宗寳慶元年止癸巳宋理宗紹定六年凡九年表例説見第九十四卷御定歴代紀事年表卷九十五
-  hash: sha256:8b190c85e39b74c43f3a85ca0e3f398d397d11e09c66077799616d6a44f30cb1
+  text: 欽定四庫全書御定歷代紀事年表卷九十五起乙酉宋理宗寶慶元年止癸巳宋理宗紹定六年凡九年表例説見第九十四卷御定歷代紀事年表卷九十五
+  hash: sha256:4bb50faae2215bd5f7cbe0668f4e83f0a89497402b5ff5f18c44bbad060fa2cd
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_091-1a, image: WYG0390/WYG0390-0908a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_091.txt
-hash: sha256:d03d74b54af56ba8ef8e23d780b2b674697942fa1e1bc2dee3355141630ef97d
+hash: sha256:c356f72c1a27799fe849264c4e8bdb009cbcce2be002e3ce54175f1d6f132027

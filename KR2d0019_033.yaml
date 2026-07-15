@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷三十五起庚午漢獻帝初平元年止乙酉漢獻帝建安十年凡十六年表例説臣之樞謹按東漢宗室諸王東海王羨等至曹丕稱帝俱降爲侯今不於丕稱帝之年見之而提叙於諸王嗣封之年不予其降亦不没其實也御定歴代紀事年表卷三十五
-  hash: sha256:b3636b3e1543b026a8aac7a7aa899a80444cf5e670548a5a5ad688ed3539625e
+  text: 欽定四庫全書御定歷代紀事年表卷三十五起庚午漢獻帝初平元年止乙酉漢獻帝建安十年凡十六年表例説臣之樞謹按東漢宗室諸王東海王羡等至曹丕稱帝俱降為侯今不於丕稱帝之年見之而提敘於諸王嗣封之年不豫其降亦不沒其實也御定歷代紀事年表卷三十五
+  hash: sha256:810d06c8a8a1f3c01124388bf3f1d3de4775a8a508afc0f757e35877b1ef58cf
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_033-1a, image: WYG0388/WYG0388-0542a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_033.txt
-hash: sha256:2b5a18a568f058a98ad80268571f6fa7a2331a7a496cbedda3723762efeb7739
+hash: sha256:6cc4dbec04c7a14e2d4cf894f10a37511a02973fa6f32e5263a888e7c6604c2a

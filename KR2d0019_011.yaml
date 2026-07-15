@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷十二起辛未周定王十有七年止己丑周簡王十有四年凡十九年表例説臣之樞謹案定王十六年五霸始畢故另分卷帙餘見第八卷御定歴代紀事年表卷十二
-  hash: sha256:e1d92af9f4f282ddfa6df90c300a11c14ed568797aa171f59b2c42a46c290cef
+  text: 欽定四庫全書御定歷代紀事年表卷十二起辛未周定王十有七年止己丑周簡王十有四年凡十九年表例説臣之樞謹案定王十六年五霸始畢故另分卷帙餘見第八卷御定歷代紀事年表卷十二
+  hash: sha256:20b15fd9d270630284a1d496d7ee6eb863c1f7550c1293ddff1b117624110a79
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_011-1a, image: WYG0387/WYG0387-0313a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_011.txt
-hash: sha256:5239bfac1857892c33705ff74ed977e2fa2f6d6a6dad73e1b678e57699e79b72
+hash: sha256:eace4461f2d74501416eb94f63e2f308dd44e2df66a773aa2d05b46af251cbba

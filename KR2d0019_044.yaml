@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷四十七起壬申宋文帝元嘉九年魏太武帝延和元年止庚寅宋文帝元嘉二十七年魏太武帝太平真君十一年凡十九年表例說見第四十六卷御定歴代紀事年表卷四十七
-  hash: sha256:9add4d571dc1d25cf71630dd0cf65279bff742ae7c2674efedd63433974e95cd
+  text: 欽定四庫全書御定歷代紀事年表卷四十七起壬申宋文帝元嘉九年魏太武帝延和元年止庚寅宋文帝元嘉二十七年魏太武帝太平真君十一年凡十九年表例説見第四十六卷御定歷代紀事年表卷四十七
+  hash: sha256:38b2f7d00ce119a49eea123b21dfc21be6fd8971a1f0b58b99af5455a873e13f
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_044-1a, image: WYG0389/WYG0389-0079c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_044.txt
-hash: sha256:03e23019014412246f6c15e78196b3f75a8925eed3cfdddfb84a392616d1a883
+hash: sha256:d55688b7edae74eb2a1b0cc6a6199648240a2733a57ebe588f3c32cc360de16e

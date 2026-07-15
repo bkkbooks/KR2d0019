@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 欽定四庫全書御定歴代紀事年表卷九十六起甲午宋理宗端平元年止己未宋理宗開慶元年凡二十六年表例説見第九十四卷御定歴代紀事年表卷九十六
-  hash: sha256:7b8d9dbf787df013983258fd1a23470a4e49b9e3c026cec16237859503820505
+  text: 欽定四庫全書御定歷代紀事年表卷九十六起甲午宋理宗端平元年止己未宋理宗開慶元年凡二十六年表例説見第九十四卷御定歷代紀事年表卷九十六
+  hash: sha256:4f4bb217af39d6d876957bbd993ad21f235f7ef5431d5a7e904ea25a0e73096e
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2d0019_WYG_092-1a, image: WYG0391/WYG0391-0029a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2d0019/KR2d0019_092.txt
-hash: sha256:250a665c82722245879c7d89dbbe9278f928dd7efe53f2c6c4c5c689c53223f6
+hash: sha256:b90d53110210e149eaa7646d25899f5a9e7e7cedb007dafad9fb213ee60467af
