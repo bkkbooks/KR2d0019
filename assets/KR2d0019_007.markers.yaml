@@ -19,6 +19,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR2d0019_WYG_007-1a03}
   - {type: indent, offset: 16, content: 　　, id: KR2d0019_krp_007-bkkind2}
   - {type: punctuation, offset: 16, content: (, id: KR2d0019_krp_007-bkkpn1}
+  - {type: voice, offset: 16, length: 21, name: note, id: n1}
   - {type: punctuation, offset: 27, content: /, id: KR2d0019_krp_007-bkkpn2}
   - {type: 'kr:non-cjk', offset: 27, content: ○, id: KR2d0019_krp_007-bkkkrnonc1}
   - {type: substitution, offset: 31, original: 荘, replacement: 莊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20700}}
@@ -35,6 +36,7 @@ markers:
   - {type: line-break, offset: 45, content: '', id: KR2d0019_WYG_007-1a05}
   - {type: indent, offset: 45, content: 　　　　, id: KR2d0019_krp_007-bkkind4}
   - {type: punctuation, offset: 45, content: (, id: KR2d0019_krp_007-bkkpn4}
+  - {type: voice, offset: 45, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 46, content: /, id: KR2d0019_krp_007-bkkpn5}
   - {type: punctuation, offset: 46, content: ), id: KR2d0019_krp_007-bkkpn6}
   - {type: 'kr:newline', offset: 63, content: '
@@ -898,4 +900,4 @@ markers:
 
       ', id: KR2d0019_krp_007-bkkkrnewl237}
   back: []
-hash: sha256:11955bb129fc995e08cb8bea3724e394281966e589bbe1d7aa49e392674a8fdd
+hash: sha256:6af4fab8f3e499c1fd0d459fa600e25151890e3769aa7778a7eed5b7bbfa2f1e

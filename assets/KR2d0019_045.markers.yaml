@@ -19,6 +19,7 @@ markers:
   - {type: line-break, offset: 18, content: '', id: KR2d0019_WYG_045-1a03}
   - {type: indent, offset: 18, content: 　　, id: KR2d0019_krp_045-bkkind2}
   - {type: punctuation, offset: 18, content: (, id: KR2d0019_krp_045-bkkpn1}
+  - {type: voice, offset: 18, length: 39, name: note, id: n1}
   - {type: punctuation, offset: 38, content: /, id: KR2d0019_krp_045-bkkpn2}
   - {type: punctuation, offset: 57, content: ), id: KR2d0019_krp_045-bkkpn3}
   - {type: 'kr:newline', offset: 57, content: '
@@ -639,4 +640,4 @@ markers:
 
       ', id: KR2d0019_krp_045-bkkkrnewl171}
   back: []
-hash: sha256:4d652a1016c1fdb0db22b01e359c9ed81162a0e9e7a27f71671eaa96c5a0e4e0
+hash: sha256:098e4c4255b7cab650bdb9dba8cf196b46da92622f25f735744ac940d7bbeda3
